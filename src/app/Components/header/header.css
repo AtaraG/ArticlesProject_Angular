@@ -1,0 +1,27 @@
+.main-header {
+  padding: 30px 0;
+  text-align: center;
+  background-color: #fffdfb; /* רקע שמנת */
+  border-bottom: 1px solid #e9e2d7;
+}
+
+.main-header h1 {
+  font-family: 'Playfair Display', serif; /* פונט יוקרתי */
+  color: #4a4238; /* חום קפה */
+  font-size: 2.8rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.main-header h1 span {
+  color: #8e7d6a; /* גוון מוקה למילה השנייה */
+  font-weight: 300;
+}
+
+.main-header p {
+  color: #a69a8b; /* ניוד עדין */
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-top: 5px;
+}

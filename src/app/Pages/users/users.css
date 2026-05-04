@@ -1,0 +1,43 @@
+/* המיכל הראשי שדואג למרכוז */
+.users-container {
+  max-width: 650px; /* רוחב צר יותר הנותן מראה של רשימה מהודקת */
+  margin: 60px auto; /* מרכוז ורווח נדיב מהחלק העליון של המסך */
+  padding: 0 25px;
+  direction: rtl;
+}
+
+/* עיצוב הכותרת */
+header h2 {
+  font-family: 'Playfair Display', serif; /* פונט אלגנטי */
+  color: #4a4238; /* חום קפה עמוק */
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* קו דקורטיבי מתחת לכותרת */
+header h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 2px;
+  background-color: #8e7d6a; /* גוון מוקה */
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* סידור הכרטיסים */
+.users-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* רווח קבוע בין המשתתפים */
+}
+
+/* הודעה כשאין משתמשים */
+.users-grid p {
+  text-align: center;
+  color: #a69a8b;
+  font-style: italic;
+  margin-top: 20px;
+}

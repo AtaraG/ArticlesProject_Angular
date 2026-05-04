@@ -1,0 +1,146 @@
+/* מיכל ראשי */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 80vh;
+  padding: 40px 20px;
+  direction: rtl;
+  background-color: #faf9f7;
+}
+
+/* כרטיס הפרופיל */
+.profile-card {
+  background-color: #ffffff;
+  border: 1px solid #e9e2d7;
+  border-radius: 24px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 40px rgba(142, 125, 106, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column; /* מבטיח שהאלמנטים יסודרו אחד מתחת לשני */
+}
+
+.profile-title {
+  color: #4a4238;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* פרטי משתמש */
+.user-info {
+  margin-bottom: 25px;
+  text-align: right;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3eee7;
+}
+
+.label {
+  color: #a69a8b;
+  font-weight: 500;
+}
+
+.value {
+  color: #5e5449;
+  font-weight: 600;
+}
+
+/* מיכל הסטטוס - תיקון המרווחים */
+.status-container {
+  background-color: #f8f4f0; 
+  padding: 20px;
+  border-radius: 16px;
+  margin: 20px 0 35px 0; /* הוספת מרווח ברור למעלה ולמטה */
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-container h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #8e7d6a;
+}
+
+/* עיצוב התגים (Badges) */
+.badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.badge.eligible {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+}
+
+.badge.not-eligible {
+  background-color: #fff3e0;
+  color: #ef6c00;
+  border: 1px solid #ffe0b2;
+}
+
+/* פעולות - כפתורים */
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: auto; /* דוחף את הפעולות לתחתית הכרטיס אם יש גובה קבוע */
+}
+
+.btn-articles {
+  background-color: #8e7d6a;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none; /* למקרה שזה לינק שמעוצב ככפתור */
+}
+
+.btn-articles:hover {
+  background-color: #7a6b5a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(122, 107, 90, 0.2);
+}
+
+.btn-back {
+  color: #a69a8b;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+  padding: 5px;
+}
+
+.btn-back:hover {
+  color: #8e7d6a;
+  text-decoration: underline;
+}
+
+/* הודעת שגיאה/טעינה */
+.not-found {
+  text-align: center;
+  color: #a69a8b;
+  padding: 50px;
+  background: white;
+  border-radius: 24px;
+  margin: 40px auto;
+  max-width: 400px;
+}

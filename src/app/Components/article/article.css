@@ -1,0 +1,95 @@
+/* כרטיס המאמר */
+.article-card {
+  background: #ffffff;
+  border: 1px solid #e9e2d7;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+  direction: rtl; /* מבטיח יישור לימין לכל הכרטיס */
+  text-align: right;
+}
+
+/* אפקט ריחוף עדין */
+.article-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(74, 66, 56, 0.08);
+}
+
+.article-card.is-read {
+  background-color: #fdfaf5; /* קרם עדין */
+  border-color: #f1ede4;     /* מסגרת חולית */
+}
+/* כותרת */
+.article-title {
+  margin: 0;
+  color: #4a4238;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* תקציר */
+.article-summary {
+  color: #7c6f5f;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* שורת הפוטר - כאן מוגדר שהכפתור יהיה משמאל */
+.article-footer {
+  display: flex;
+  flex-direction: row-reverse; /* הופך את הסדר: הטקסט נשאר בימין, הכפתור עובר לשמאל */
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #f0ede9;
+}
+
+/* טקסט הסטטוס (מצד ימין) */
+.read-status-text {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #a69a8b;
+}
+
+.article-card.is-read .read-status-text {
+  color: #5d8a5d;
+}
+
+/* הכפתור (מצד שמאל) */
+.btn-toggle {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #4a4238;
+  color: #ffffff;
+}
+
+.btn-toggle:hover {
+  background-color: #5d5346;
+}
+
+/* עיצוב כפתור במצב "בטל סימון" */
+.btn-toggle.btn-unread {
+  background-color: #f0ede9;
+  color: #4a4238;
+  border: 1px solid #d1c7b7;
+}
+
+.btn-toggle.btn-unread:hover {
+  background-color: #e5e0d8;
+}
+
+/* אייקון הסטטוס */
+.status-icon {
+  margin-left: 8px; /* רווח קטן מהטקסט */
+}

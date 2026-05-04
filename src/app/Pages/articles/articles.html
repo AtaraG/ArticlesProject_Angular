@@ -1,0 +1,21 @@
+<div class="grid-container">
+    <div class="navigation-header">
+    <a [routerLink]="['/user', Userid()]" class="btn-back">חזרה לפרופיל המשתמש</a>
+  </div>
+  <div class="completion-status-bar" [class.is-completed]="isAllRead()">
+    <span class="status-icon">
+      {{ isAllRead() ? '✔' : '⏳' }}
+    </span>
+    <span class="status-text">
+      {{ isAllRead() ? 'השלמת את קריאת כל המאמרים!' : 'טרם סיימת לקרוא את כל המאמרים המוקצים לך.' }}
+    </span>
+  </div>
+
+  @for (item of userArticles(); track item.id) {
+    <app-article [article]="item"></app-article>
+  }
+  
+  @empty {
+    <p class="empty-message">לא נמצאו מאמרים להצגה.</p>
+  }
+</div>

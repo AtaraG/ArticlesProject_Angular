@@ -1,0 +1,25 @@
+<div class="article-card" [class.is-read]="article().isRead">
+  <div class="article-header">
+    <h3 class="article-title">{{ article().title }}</h3>
+    <span class="status-icon">
+      {{ article().isRead ? '✅' : '📖' }}
+    </span>
+  </div>
+
+  <p class="article-summary">
+    {{ article().summary }}
+  </p>
+
+  <div class="article-footer">
+    <span class="read-status-text">
+      {{ article().isRead ? 'נקרא בהצלחה' : 'טרם נקרא' }}
+    </span>
+    
+    <button 
+      class="btn-toggle" 
+      [class.btn-unread]="article().isRead"
+      (click)="onUpdateRead()">
+      {{ article().isRead ? 'בטל סימון קריאה' : 'סמן כנקרא' }}
+    </button>
+  </div>
+</div>

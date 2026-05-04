@@ -1,0 +1,42 @@
+<div class="profile-container">
+  @if (currentUser()) {
+    <div class="profile-card">
+      <h2 class="profile-title">פרופיל משתמש</h2>
+      
+      <div class="user-info">
+        <div class="info-row">
+          <span class="label">שם מלא:</span>
+          <span class="value">{{ currentUser()?.name }}</span>
+        </div>
+        <div class="info-row">
+          <span class="label">אימייל:</span>
+          <span class="value">{{ currentUser()?.email }}</span>
+        </div>
+      </div>
+
+      <div class="status-container">
+  <h3>סטטוס קורס:</h3>
+  @if (isCompletedRead()) {
+    <span class="badge eligible">כשיר לקורס ✅</span>
+  } @else {
+    <span class="badge not-eligible">טרם השלים דרישות ⏳</span>
+  }
+</div>
+
+      <div class="profile-actions">
+        <button class="btn-articles" [routerLink]="['/user', Userid(), 'articles']">
+          מעבר לרשימת מאמרים
+        </button>
+        
+        <!-- כפתור חזרה פשוט -->
+        <a routerLink="/users" class="btn-back">חזרה לרשימת המשתמשים</a>
+      </div>
+    </div>
+  } @else {
+    <!-- תצוגה במקרה שהנתונים עדיין נטענים או שה-ID לא נמצא -->
+    <div class="not-found">
+      <p>טוען נתונים או שהמשתמש אינו קיים במערכת...</p>
+      <a routerLink="/users">חזרה לרשימה</a>
+    </div>
+  }
+</div>

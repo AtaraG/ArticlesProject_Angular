@@ -1,0 +1,13 @@
+<section class="users-container">
+  <header>
+    <h2>רשימת משתתפים</h2>
+  </header>
+
+  <div class="users-grid">
+    @for (user of userslist(); track user.id) {
+      <app-user [userData]="user" />
+    } @empty {
+      <p>לא נמצאו משתמשים במערכת</p>
+    }
+  </div>
+</section>

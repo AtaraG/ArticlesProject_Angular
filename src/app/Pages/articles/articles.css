@@ -1,0 +1,87 @@
+.grid-container {
+  max-width: 800px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  direction: rtl;
+}
+
+/* העיצוב הכללי של השורה */
+.completion-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border-radius: 16px;
+  font-weight: 600;
+  transition: all 0.4s ease;
+  margin-bottom: 20px;
+  
+  /* עיצוב למצב "טרם הושלם" - צבעי ניוד/חום עדינים */
+  background-color: #f8f4f0; 
+  border: 1px solid #e9e2d7;
+  color: #8e7d6a;
+}
+
+/* עיצוב למצב "הושלם" - ירוק מרווה */
+.completion-status-bar.is-completed {
+  background-color: #f0f4f0;
+  border-color: #dce6dc;
+  color: #435e43;
+}
+
+.status-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* אנימציה עדינה כשזה משתנה */
+.is-completed .status-icon {
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.5); }
+  100% { transform: scale(1); }
+}
+.empty-message {
+  text-align: center;
+  color: #a69a8b;
+  padding: 40px;
+}
+.navigation-header {
+  display: flex;
+  justify-content: flex-end; /* דוחף את התוכן לצד שמאל בגלל שהדף ב-RTL */
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.btn-back {
+  color: #a69a8b;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s, transform 0.2s;
+  cursor: pointer;
+  padding: 5px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-back:hover {
+  color: #8e7d6a;
+  text-decoration: underline;
+  transform: translateX(-3px); /* אנימציה קלה לכיוון שמאל */
+}
+
+/* שורת הסטטוס תישאר מתחתיו ותתפוס את כל הרוחב */
+.completion-status-bar {
+  clear: both;
+  margin-top: 10px;
+  /* שאר העיצוב שקבענו קודם... */
+}

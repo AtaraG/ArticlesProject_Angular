@@ -1,0 +1,65 @@
+/* מכלול הכרטיס */
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  background-color: #fffdfb; /* רקע ניוד בהיר מאוד */
+  border: 1px solid #e9e2d7; /* מסגרת בגוון חול עדין */
+  border-radius: 16px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  direction: rtl; /* התאמה לעברית */
+}
+
+/* אפקט ריחוף עדין */
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(142, 125, 106, 0.08);
+  border-color: #dcd3c5;
+}
+
+/* פרטי המשתמש */
+.user-info h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #4a4238; /* חום קפה עמוק */
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.user-info p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #a69a8b; /* גוון מוקה אפרפר */
+}
+
+/* אזור הכפתור */
+.user-actions {
+  display: flex;
+  align-items: center;
+}
+
+.profile-btn {
+  background-color: #f8f4f0; /* ניוד מעט כהה יותר */
+  color: #8e7d6a; /* מוקה */
+  border: 1.5px solid #8e7d6a;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: inherit;
+}
+
+/* שינוי צבע בלחיצה/ריחוף */
+.profile-btn:hover {
+  background-color: #8e7d6a;
+  color: #ffffff;
+  box-shadow: 0 4px 8px rgba(142, 125, 106, 0.2);
+}
+
+.profile-btn:active {
+  transform: scale(0.96);
+}
